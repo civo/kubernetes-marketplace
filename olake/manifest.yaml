@@ -1,0 +1,8 @@
+---
+name: olake
+title: "OLake"
+version: "0.10.2"
+maintainer: "hello@olake.io"
+description: OLake Go is an open-source EL (Extract-Load) platform that writes Apache Iceberg tables or Parquet files to object storage.
+url: https://olake.io/
+category: architecture
