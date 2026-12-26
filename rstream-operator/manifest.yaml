@@ -1,8 +1,8 @@
 ---
 name: rstream-operator
-title: rstream operator
-version: "0.5.2"
+title: rstream Kubernetes Operator
+version: "0.6.3"
 maintainer: support@rstream.io
-description: Kubernetes operator for managing rstream tunnels from declarative resources
-url: https://github.com/rstreamlabs/rstream-operator
+description: The rstream operator gives a Kubernetes Service a public HTTPS address or makes it available to authorized clients through a private tunnel.
+url: https://rstream.io/docs/tunnels/declarative-tunnels/kubernetes
 category: architecture
