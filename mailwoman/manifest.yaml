@@ -1,7 +1,7 @@
 ---
 name: mailwoman
 title: "Mailwoman"
-version: "13.1.0"
+version: "14.0.1"
 maintainer: "hello@sister.software"
 description: "Self-hosted postal-address parser, geocoder, and drop-in Nominatim, Photon, and libpostal API."
 url: https://mailwoman.post
